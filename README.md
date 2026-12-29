@@ -8,6 +8,12 @@ Ready to play? Download the latest version of my Minecraft Python game!
 
 </p>
 
+⚠️ WARNING — PC ONLY
+
+This game is designed for PC players.
+It is not compatible with Android, iOS, tablets, or web browsers.
+You must download and run the .exe file on a Windows computer to play.
+
 **Installation:**
 1. Click the Download Minecraft button.
 2. Download `Minecraft.exe`.
